@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "system",
-        "version": "26.11.28",
-        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.11.28/LUMA_Setup_v26.11.28.exe",
-        "sha256": "545247b8a9f5fa2d37b6ab828691d21b4b13f70b7f8984d9f26ca0be7aee5107",
-        "size": 617530589,
-        "issued_at": 1795899582,
-        "expires_at": 1798491582,
-        "release_notes": "LUMA System 26.11.28\n\n- Fixes startup payment-label normalization advancing unchanged record synchronization timestamps and origins. Canonical PAID/UNPAID rows retain their revisions; legacy labels normalize once and real edits still advance revisions.\n- Includes 03:00 Asia/Baghdad previous-day reports, registered original downloads/previews, and authenticated LUMA Network controls.\n- Includes optional LUMA Alerts Home Screen notifications; iPhone Home Screen installation and explicit permission are required.\n\nUpdate every LUMA System computer to 26.11.28; older peers still have the revision-normalization bug. Requires LUMA Mobile 1.2 or later and LUMA Network 26.11.22 or later for Network controls.\n\nVerified: fresh 1279-case full source validation (3 declared environment skips), 994 native cases across49 suites on each architecture, 144 current native source/binary bindings, actual EXE integrity/tamper gates, all4838 encrypted installer entries, installed payload/version and exact18-table timestamp-inclusive business conservation. Physical multi-PC printing and physical iPhone notification delivery remain deployment checks."
+        "version": "26.11.30",
+        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.11.30/LUMA_Setup_v26.11.30.exe",
+        "sha256": "e81041082aa1538ccc5b8009e083cc4a8845d4c23c43a821a325e6adc5ea43ff",
+        "size": 617546476,
+        "issued_at": 1796108819,
+        "expires_at": 1798700819,
+        "release_notes": "LUMA System 26.11.30\n\n- Separates active Network files from recoverable Trash on iPhone.\n- Adds material filters with complete, correctly paginated counts.\n- Supports actual Nest previews followed by explicit Save on the selected Windows computer.\n- Binds preview and Save to the paired phone, selected originals and their current revisions.\n\nUse LUMA Mobile 1.3.0 and LUMA Network 26.11.30 for the new mobile workflow. Update every System and Network computer before checking the shared production workflow."
     },
     "key_id": "luma-system-update-20261016",
-    "signature": "GBdFujk9TOXpEUBbRc9dUdIxtdUEwQKsNUrmxvY3o+0Wq1kurerWWIaa62eCC/aSD4+0tOfQ79WiAxqbzYotBA=="
+    "signature": "LPcEy0ef4XmA5U7RnOB5lQC/65mPsIupI8+DHL08MUugBx4VeJviuQLnmDQ4d0T7vtbRmnb7ULKGNNbLNf7tBQ=="
 }
