@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "system",
-        "version": "26.12.3",
-        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.3/LUMA_Setup_v26.12.3.exe",
-        "sha256": "2446e2f0ecddafebcf8efa75da2998d1096f11f6cae91b56d217605ac7c49ad8",
-        "size": 617695927,
-        "issued_at": 1796326122,
-        "expires_at": 1798918122,
-        "release_notes": "## LUMA System 26.12.3\n\n- WhatsApp Web now loads its bundled Chrome and Selenium components when you choose WA Login. The Windows installer supplies the browser automation runtime for both 32-bit and 64-bit editions.\n- The Mobile Network file list includes modification dates and orders the newest files first before pagination. Update LUMA Network to 26.12.6 and LUMA Mobile to 1.3.1 for the corresponding file dates and Nest preview improvements.\n\n## بە کوردی\n\n- لە **WA Login** بەشەکانی Selenium و Chrome لە پەکێجی System بار دەبن. دامەزرێنەری Windows پێداویستییەکانی هەردوو وەشانی 32 و 64 بیتی لەگەڵ خۆی دەهێنێت.\n- لیستی فایلەکانی Network بۆ مۆبایل بەروار و کاتی فایلەکان پیشان دەدات و نوێترین فایل لە سەرەوە دەردەکەوێت. بۆ چاککردنی Nest Preview و بینینی بەروارەکان، Network 26.12.6 و Mobile 1.3.1 بەکاربهێنە."
+        "version": "26.12.15",
+        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.15/LUMA_Setup_v26.12.15.exe",
+        "sha256": "9ccdc33158d3d1441302f240a5d3ad57ce9a6410488addeaef76aeb27b8d74ca",
+        "size": 617726797,
+        "issued_at": 1797535757,
+        "expires_at": 1800127757,
+        "release_notes": "## LUMA System 26.12.15\n\n- The production bridge finds the original artwork when the ledger entry includes an operator note. It retries pending registration when artwork appears later in the configured Ready folder.\n- An authenticated printer reports **Pending → Ready to Print → Printing → Successfully** as the original reaches its queue, the operator saves a Nest or starts print handling, and the final output is moved to the configured archive.\n- Folder reconciliation scans fewer filenames and keeps one refresh worker active. The background reminders use the existing master timer.\n\n## کوردی\n\n- System فایلە سەرەکییەکە دەدۆزێتەوە کاتێک لە تۆمارەکەدا تێبینی هەیە. ئەگەر فایل دواتر بگات، تۆمارکردن خۆکار دووبارە هەوڵ دەداتەوە.\n- لەگەڵ LUMA Networkـی نوێ، دۆخەکانی Pending، Ready to Print، Printing و Successfully لە نێوان بەرنامەکان دەگوازرێنەوە.\n- پشکنینی فۆڵدەر و نوێکردنەوەی خشتە لە کاتی بێکاری کارێکی کەمتر دەکەن."
     },
     "key_id": "luma-system-update-20261016",
-    "signature": "DzrHNhjlIl4own8G/UzmzEwvgbjKI9pqviJPd7ZUJ+W3DfjqP+0HyEFdgH5M3oQwrbmgFF+/xR1HAttRd/ckDw=="
+    "signature": "JtNLC5tEJJP2JDg2JIx2o4SAGoV0QOkUBwiGhjZCq9KqttTaWYbkhOe3tc6sD+Ug6mxu+OYkl9PSUkwy1TeGBg=="
 }
