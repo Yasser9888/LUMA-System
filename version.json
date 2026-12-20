@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "system",
-        "version": "26.12.15",
-        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.15/LUMA_Setup_v26.12.15.exe",
-        "sha256": "9ccdc33158d3d1441302f240a5d3ad57ce9a6410488addeaef76aeb27b8d74ca",
-        "size": 617726797,
-        "issued_at": 1797535757,
-        "expires_at": 1800127757,
-        "release_notes": "## LUMA System 26.12.15\n\n- The production bridge finds the original artwork when the ledger entry includes an operator note. It retries pending registration when artwork appears later in the configured Ready folder.\n- An authenticated printer reports **Pending → Ready to Print → Printing → Successfully** as the original reaches its queue, the operator saves a Nest or starts print handling, and the final output is moved to the configured archive.\n- Folder reconciliation scans fewer filenames and keeps one refresh worker active. The background reminders use the existing master timer.\n\n## کوردی\n\n- System فایلە سەرەکییەکە دەدۆزێتەوە کاتێک لە تۆمارەکەدا تێبینی هەیە. ئەگەر فایل دواتر بگات، تۆمارکردن خۆکار دووبارە هەوڵ دەداتەوە.\n- لەگەڵ LUMA Networkـی نوێ، دۆخەکانی Pending، Ready to Print، Printing و Successfully لە نێوان بەرنامەکان دەگوازرێنەوە.\n- پشکنینی فۆڵدەر و نوێکردنەوەی خشتە لە کاتی بێکاری کارێکی کەمتر دەکەن."
+        "version": "26.12.20",
+        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.20/LUMA_Setup_v26.12.20.exe",
+        "sha256": "e107c837484c3e9e400fe18bb183f152ee4661b9bcada4d1b87b9238fcf55ed4",
+        "size": 617738318,
+        "issued_at": 1797750455,
+        "expires_at": 1800342455,
+        "release_notes": "## LUMA System 26.12.20\n\n- Production jobs share original artwork timestamps when the source file provides them. LUMA Network records the verified copy’s arrival separately.\n- Paired production status follows Pending, Ready to Print, Printing and Successfully. Completion requires the matching output files to be archived.\n- The release works with the updated LUMA Network print history and recovery workflow.\n\n## کوردی\n\n- کاتی فایلی سەرەکی لەگەڵ کاری چاپ بۆ Network دەنێردرێت کاتێک لە سەرچاوەکە بەردەست بێت. Network کاتی وەرگرتنی کۆپیی پشتڕاستکراوە تۆمار دەکات.\n- دۆخی چاپ بە ڕیز دەگوازرێتەوە لە Pending تا Ready to Print، Printing و Successfully. تەواوبوون دوای پشتڕاستکردنەوەی دەرچووە پەیوەندیدارەکان لە ئەرشیف تۆمار دەکرێت.\n- ئەم وەشانە لەگەڵ مێژووی چاپ و بەردەوامکردنەوەی چاپ لە LUMA Network کار دەکات."
     },
     "key_id": "luma-system-update-20261016",
-    "signature": "JtNLC5tEJJP2JDg2JIx2o4SAGoV0QOkUBwiGhjZCq9KqttTaWYbkhOe3tc6sD+Ug6mxu+OYkl9PSUkwy1TeGBg=="
+    "signature": "oBYsIe+4yigq5yEU9SqG1OmFAtIjw2h7Plja2f/J7Fk7od1DLvxA5CQQCB4vpNAC0gxCivhjGuapfGS595t3Cw=="
 }
