@@ -2,14 +2,14 @@
     "payload": {
         "kind": "update",
         "product": "system",
-        "version": "26.12.28",
-        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.28/LUMA_Setup_v26.12.28.exe",
-        "sha256": "4e1eb373fee110c83d5f0cb804e12a0bd1c61dc9f92ee4dd0803cfbf3ab814db",
-        "size": 618191731,
-        "issued_at": 1798409520,
-        "expires_at": 1801001520,
-        "release_notes": "## LUMA System 26.12.28\n\n### پەیوەندی لەگەڵ LUMA Network\n- لە Network Status ناونیشانی IPـی سێرڤەری چاپ ببینە. ئەگەر زیاتر لە یەک کارت تۆڕت هەیە، لە Print server IP ئەوەی لە تۆڕی چاپە هەڵبژێرە.\n- کێشەی پڕبوونی لیستی کۆمپیوتەرەکانی چاپ چارەسەر کرا. تۆماری پێشووتر دەپارێزرێت و ئامێری نوێ دوای پشتڕاستکردنەوەی پەیوەندی تۆمار دەکرێت.\n- هەردوو بەرنامەکە نوێ بکەرەوە. ئەگەر Network بە خۆکار سێرڤەرەکەی نەدۆزییەوە، IPـەکە لە Automatic connections بنووسە.\n\n### English\n- Network Status shows the print server IPv4 and ports. Use Automatic or select the local adapter on the shop LAN. LUMA Network can save this IPv4 for direct discovery on the same LAN.\n- Fixes exhausted legacy printer registrations. Existing printer credentials and queues are retained. A discovery request alone no longer reserves a permanent printer slot.\n- Pending waits for a verified original on a separate print PC. Ready To Print means the job is available there. Printing follows a registered Nest or manual download. Successfully follows verified archival in old Download. These stages track the file workflow, not physical printer telemetry.\n- Update LUMA Network and System together. LAN discovery uses UDP 48526 and the production service uses TCP 48525."
+        "version": "26.12.29",
+        "download_url": "https://github.com/Yasser9888/LUMA-System/releases/download/v26.12.29/LUMA_Setup_v26.12.29.exe",
+        "sha256": "5e7189b13d9d13541eaa5db43c53ed75ecff91c999752df24ca54d8b3b881d92",
+        "size": 618297623,
+        "issued_at": 1798551860,
+        "expires_at": 1801143860,
+        "release_notes": "## LUMA System 26.12.29\n\n### دۆخی چاپ لەسەر تۆڕ\n- کۆمپیوتەری Client دۆخی پشتڕاستکراوەی چاپ بە جیا بۆ Master دەنێرێت. دۆخی چاپی کاری پارەدراو و پارەنەدراو بەبێ گۆڕینی نرخ و پارەدان نوێ دەبێتەوە.\n- ئەگەر پەیوەندی بپچڕێت، دوا دۆخی پشتڕاستکراوە پاشەکەوت دەبێت و ناردنەوەی تاقی دەکرێتەوە. وەڵامێکی کۆن دۆخی چاپ ناگەڕێنێتەوە بۆ قۆناغی پێشوو.\n- کاتێک Network فایلەکەی لە کۆمپیوتەری چاپ ئامادە کرد و لە لیست پیشانی دا، Pending دەبێتە Ready To Print. پاشەکەوتکردنی Nest یان داگرتنی دەستی دۆخەکە دەکاتە Printing. دوای پشتڕاستکردنەوەی هەموو دەرئەنجامەکانی چاپ لە old Download، دۆخ دەبێتە Successfully.\n- لە Network Status ناونیشانی IPv4، دوا پەیوەندیی کۆمپیوتەری چاپ و دوا وەڵامی دۆخی چاپ دەبینیت. لەسەر کۆمپیوتەری چاپ هەمان IP لە Settings → LUMA System دابنێ. ئەگەر UDP وەڵامی نەدا، Network هەوڵی پەیوەندیی ڕاستەوخۆ بە TCP 48525 دەدات.\n\nهەموو کۆمپیوتەرەکانی LUMA System و LUMA Network بۆ 26.12.29 نوێ بکەرەوە. کاتی Windows لەسەر هەموویان هاوکات بێت."
     },
     "key_id": "luma-system-update-20261016",
-    "signature": "NiSjYn4zglEr3K1rEfcoBNk1oJWSFeoGSTS/TVkNQUt5yb6hj0I/UrosFgpUeXX/jTzKvkN7UpENIXpE7iNNDw=="
+    "signature": "ZQwlpxWeUjGN9onMB5dWrljl6wCWGBc45nxu3PCwAbXQL+waaRYhZmh/gm1IZo85M2OkxSIO8DDYss8YiWDIBA=="
 }
